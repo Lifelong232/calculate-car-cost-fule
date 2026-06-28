@@ -1,0 +1,266 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f111a;
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #e65100, #ff8f00);
+    text-align: center;
+    padding: 3rem 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+#search-form {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+#search-input {
+    width: 100%;
+    max-width: 450px;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+header button {
+    padding: 0.9rem 1.8rem;
+    background-color: #1a1a1a;
+    border: none;
+    color: #ff8f00;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+header button:hover {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+main {
+    max-width: 1300px;
+    margin: 2.5rem auto;
+    padding: 0 1.5rem;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2.5rem;
+}
+
+h2 {
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #ff8f00;
+    padding-left: 12px;
+    font-size: 1.5rem;
+}
+
+/* Kiri: Grid Hasil Mobil */
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.car-card {
+    background-color: #1a1d29;
+    border: 1px solid #2d3142;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+    overflow: hidden;
+}
+
+.car-card:hover {
+    transform: translateY(-4px);
+    border-color: #ff8f00;
+}
+
+.car-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    background-color: #262a3b;
+    border-bottom: 1px solid #2d3142;
+}
+
+.car-card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.car-card h3 {
+    font-size: 1.1rem;
+    color: #ff8f00;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #2d3142;
+    padding-bottom: 0.5rem;
+}
+
+.specs p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #cfd8dc;
+}
+
+.select-btn {
+    margin-top: 1.5rem;
+    background-color: #3f51b5;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+.select-btn:hover {
+    background-color: #283593;
+}
+
+/* Kanan: Box Kalkulator */
+.calc-box {
+    background-color: #1a1d29;
+    border: 1px solid #ff8f00;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.calc-note {
+    font-size: 0.85rem;
+    color: #b0bec5;
+    background-color: #262a3b;
+    padding: 0.8rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+    color: #b0bec5;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #0f111a;
+    border: 1px solid #2d3142;
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+}
+
+.form-group input[readonly] {
+    background-color: #212533;
+    color: #819ca9;
+    cursor: not-allowed;
+}
+
+#btn-calculate {
+    width: 100%;
+    padding: 1rem;
+    background-color: #00e676;
+    color: #000;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s;
+}
+
+#btn-calculate:hover {
+    background-color: #00c853;
+}
+
+/* Hasil Kalkulasi Display */
+.result-display {
+    margin-top: 2rem;
+    background-color: #0f111a;
+    border-left: 5px solid #00e676;
+    padding: 1.5rem;
+    border-radius: 0 8px 8px 0;
+}
+
+.result-display h3 {
+    margin-bottom: 0.8rem;
+    color: #00e676;
+}
+
+.result-display p {
+    margin-bottom: 0.5rem;
+    font-size: 1.05rem;
+}
+
+.price-tag {
+    color: #00e676;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+/* Teks Status */
+.loading, .error, .info-text {
+    text-align: center;
+    padding: 2rem;
+    color: #90a4ae;
+    grid-column: 1 / -1;
+}
+
+.error {
+    color: #ff5252;
+    font-weight: 500;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #07080d;
+    color: #546e7a;
+    margin-top: 5rem;
+    font-size: 0.9rem;
+}
+
+/* Responsif Layar HP */
+@media (max-width: 900px) {
+    .content-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarCost - Spesifikasi & Kalkulator Biaya Mobil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏎️ CarCost Hub</h1>
+        <p>Cari spesifikasi mobil impianmu dan hitung simulasi biaya bensin bulanannya!</p>
+        
+        <form id="search-form">
+            <input type="text" id="search-input" placeholder="Ketik MERK mobil saja (misal: toyota, honda, nissan, porsche)..." required>
+            <button type="submit">Cari Mobil</button>
+        </form>
+    </header>
+
+    <main>
+        <div class="content-wrapper">
+            <section class="results-section">
+                <h2>Daftar Mobil Ditemukan</h2>
+                <div id="car-container" class="car-grid">
+                    <div class="info-text">Silakan ketik merk mobil di atas untuk memulai pencarian.</div>
+                </div>
+            </section>
+
+            <section class="calculator-section">
+                <h2>📊 Kalkulator Biaya Bensin Bulanan</h2>
+                <div class="calc-box">
+                    <p class="calc-note">Pilih atau klik tombol <strong>"Hitung Biaya"</strong> pada mobil di sebelah kiri untuk memasukkan data konsumsi bensin otomatis ke sini.</p>
+                    
+                    <div class="form-group">
+                        <label for="car-name">Mobil yang Dipilih:</label>
+                        <input type="text" id="car-name" readonly placeholder="Belum ada mobil dipilih">
+                    </div>
+
+                    <div class="form-group" style="display: none;">
+                        <input type="number" id="car-mpg" readonly placeholder="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fuel-price">Harga BBM per Liter (Rupiah):</label>
+                        <input type="number" id="fuel-price" value="13000" placeholder="Contoh: 13000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="daily-distance">Jarak Tempuh Harian (Km):</label>
+                        <input type="number" id="daily-distance" value="40" placeholder="Contoh: 40">
+                    </div>
+
+                    <button id="btn-calculate" type="button">Hitung Simulasi</button>
+
+                    <div id="calc-result" class="result-display" style="display: none;">
+                        <h3>Hasil Estimasi:</h3>
+                        <p>Konsumsi BBM: <strong id="res-kml">0</strong> Km/Liter</p>
+                        <p>Kebutuhan BBM: <strong id="res-liter">0</strong> Liter/Bulan</p>
+                        <p>Biaya Bensin: <span class="price-tag">Rp <span id="res-cost">0</span></span> /Bulan</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CarCost Project - Powered by NHTSA vPIC API</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
